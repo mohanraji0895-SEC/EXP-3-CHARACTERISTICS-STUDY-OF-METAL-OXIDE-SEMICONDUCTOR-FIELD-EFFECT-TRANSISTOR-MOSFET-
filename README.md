@@ -7,7 +7,7 @@ To simulate the drain and transfer characteristics of a MOSFET using LTspice sof
 •	MOSFET device/model
 •	DC voltage sources
 •	Voltage/current probes
-3. THEORY
+4. THEORY
 3.1 Transfer Characteristics
 In MOSFET applications, the input signal is the gate-to-source voltage VGS and the output is the drain current ID. The ability of a MOSFET to amplify the signal is given by the output/input ratio called transconductance.
 Transconductance:
